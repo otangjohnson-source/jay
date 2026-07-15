@@ -1,0 +1,551 @@
+nav{
+    height: 50px;
+    background-color: blue;
+    
+}
+.navigation-bar{
+    display: flex;
+    justify-content: space-evenly;
+align-items: center;
+color: azure;
+
+
+}
+
+ul{
+    display: flex;
+    list-style-type: none;
+    gap: 10px;
+    font-family:  sans-serif;
+    font-size: 20px;
+}
+ul:hover{
+    cursor: pointer;
+    color: rgb(0, 255, 251);
+}
+button{
+    height: 50px;
+    border-radius: 20px;
+    background-color: blueviolet;
+    border: none;
+
+}
+.img{
+    height:300px;
+    width: 25%;
+    border: 1px solid black;
+    background: url(./d.jpg);
+    background-size: cover;
+    background-position: top;
+    border-radius: 50%;
+
+ 
+    
+
+}
+
+
+
+
+
+.pk{
+    height: 300px;
+    width: 98%;
+    border: 1px solid black;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: black;
+    color: aliceblue;
+   
+}
+
+.kiddo{
+    height: 300px;
+    width: 50%;
+     
+   
+}
+.pakito{
+    height: 150px;
+    width: 75%;
+    border: 1px solid black;
+   margin: 0 auto;
+    margin-top: 10px;
+
+}
+.a1{
+    height: 600px;
+    width: 90%;
+    border: 1px solid black;
+   margin-top: 40px;
+    background-color: black;
+    color: aliceblue;
+
+}
+.a2{
+    margin-left: 40%;
+}
+.kid{
+    height: 400px;
+    width: 90%;
+    display: grid;
+    border: 1px solid black;
+    margin: 0 auto;
+  grid-template-columns: 1fr 1fr  1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+   
+    
+
+}
+#table-1,#table-2,#table-3,#table-4,#table-5,#table-6,#table-7{
+    width: 90%;
+    height: 170px;
+    margin-top: 10px;
+    margin-left: 20px;
+    position: relative;
+    color: black;
+    border: 1px solid white;
+
+}
+.aboy{
+    height: 100px;
+    width:40% ;
+    position: absolute;
+    margin-left: 45px;
+    margin-top: 5px;
+    background: url(./image/1.png);
+    background-position: center;
+    background-size: cover;
+    
+
+    
+
+}
+.happy-1{
+    position: absolute;
+    top: 65px;
+    left: 55px;
+    
+}
+.happy-2{
+    position: absolute;
+    top: 110px;
+    left: 60px;
+    
+}
+
+.zn{
+    height: 100px;
+    width:40% ;
+    position: absolute;
+    margin-left: 45px;
+    margin-top: 5px;
+    background: url(./image/2.jfif);
+    background-position: center;
+    background-size: cover;
+    
+
+}
+.sad{
+    position: absolute;
+    top: 75px;
+    left: 55px;
+    
+
+}
+.sad-1{
+    position: absolute;
+    top: 120px;
+    left: 60px;
+
+}
+.kind{
+    height: 60px;
+    width:40% ;
+    position: absolute;
+    margin-left: 45px;
+    margin-top: 5px;
+    background: url(./image/3.png);
+    background-position: center;
+    background-size: cover;
+    
+
+
+}
+.kind-1{
+    position: absolute;
+    top:50px;
+    left: 55px;
+    
+
+}
+.kind-2{
+     position: absolute;
+    top: 120px;
+    left: 60px;
+
+    
+}
+.otun{
+    height: 60px;
+    width:40% ;
+    position: absolute;
+    left: 45px;
+    top: 5px;
+    background: url(./image/4.png);
+    background-position: center;
+    background-size: cover;
+    
+    
+}
+.ayuk{
+    position: absolute;
+    top:50px;
+    left: 55px;
+    
+
+}
+.ojong{
+     position: absolute;
+    top: 110px;
+    left: 60px;
+
+
+}
+.egbe{
+    height: 60px;
+    width:40% ;
+    position: absolute;
+    left: 45px;
+    top: 5px;
+    background: url(./image/5.webp);
+    background-position: center;
+    background-size: cover;
+    
+
+}
+.otang{
+     position: absolute;
+    top:40px;
+    left: 70px;
+    
+
+
+}
+.denzo{
+     position: absolute;
+    top: 100px;
+    left: 70px;
+
+
+}
+.akem{
+    height: 60px;
+    width:40% ;
+    position: absolute;
+    left: 45px;
+    top: 5px;
+    background: url(./image/6.svg);
+    background-position: center;
+    background-size: cover;
+    
+
+
+}
+.junior{
+    position: absolute;
+    top:40px;
+    left: 70px;
+    
+
+}
+.pa{
+     position: absolute;
+    top: 100px;
+    left: 70px;
+
+
+}
+.pastor{
+    height: 60px;
+    width:40% ;
+    position: absolute;
+    left: 45px;
+    top: 5px;
+    background: url(./image/7.png);
+    background-position: center;
+    background-size: cover;
+    
+
+}
+.frida{
+    position: absolute;
+    top:40px;
+    left: 70px;
+    
+
+}
+.ndum{
+     position: absolute;
+    top: 100px;
+    left: 70px;
+
+
+}
+.land{
+    height: 450px;
+    width: 80%;
+    border: 1px solid red;
+    background-color: black;
+    margin: 0 auto;
+    margin-right: 190px;
+}
+.super{
+    width: 70%;
+    height: 20px;
+    border: 1px solid black;
+    margin: 0 auto;
+    margin-top: 10px;
+    background-color: black;
+    color: aliceblue;
+    
+
+}
+.car{
+    
+    position: absolute;
+    right: 40%;
+    bottom: -85%;
+
+}
+.enter{
+    position: absolute;
+    right:20% ;
+    top: 1060px;
+}
+.mark{
+    height: 300px;
+    width: 80%;
+    border: 1px solid blue;
+    margin: auto;
+    margin-top:130px ;
+   display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    background-color: black;
+    
+
+    
+    
+}
+#web,#web-1,#web-2{
+    height: 200px;
+    width: 90%;
+    border: 1px solid white;
+    position: relative;
+    margin-top: 20px;
+    margin-left: 10px;
+    background-color: black;
+    
+    
+  
+}
+.pas{
+    height: 120px;
+    width: 90%;
+    border: 1px solid white;
+    background: url(./8.webp);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    top: 60px;
+    left: 10px;
+    color: aliceblue;
+    
+   
+}
+.tab{
+    position: absolute;
+    bottom: 150px;
+    left: 20px;
+
+
+}
+.back{
+    height: 120px;
+    width: 90%;
+    border: 1px solid white;
+    background: url(./8.webp);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    top: 60px;
+    left: 10px;
+    color: aliceblue;
+    
+
+}
+.ofa{
+    position: absolute;
+    bottom: 150px;
+    left: 20px;
+    
+}
+.eng{
+     height: 120px;
+    width: 90%;
+    border: 1px solid white;
+    background: url(./8.webp);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    top: 60px;
+    left: 10px;
+    color: aliceblue;
+    
+
+
+}
+.fren{
+    position: absolute;
+    bottom: 170px;
+    left: 20px;
+
+}
+.qua{
+    margin: 0 auto;
+    border: none;
+    
+}
+.fuck{
+    height: 2000px;
+    width: 100%;
+    border: 1px solid blue ;
+    background-color: black;
+    color: white;
+}
+.mobile{
+    height: 300px;
+    width: 80%;
+    border: 1px solid white;
+    margin: 0 auto;
+    display: grid;
+     grid-template-columns: 1fr 1fr 1fr ;
+     gap: 10px;
+     position: relative;
+
+    
+
+    
+
+}
+#target-1,#target-2,#target-3{
+    height: 200px;
+    width: 70%;
+    border: 1px solid white;
+    margin-top: 100px;
+    
+    
+}
+.stay{
+    height: 50px;
+    width: 80%;
+   position: absolute;
+    bottom: 270px;
+    left: 400px;
+
+
+    
+    
+}
+.auto{
+    position: absolute;
+   right: 450px;
+    bottom: -50px;
+    
+}
+.picture{
+    height: 60px;
+    width: 40%;
+    border: 1px solid white;
+    background: url(./at.webp);
+    background-position: center;
+    background-size: cover;
+    border-radius: 50%;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.zaki{
+    position: absolute;
+    top: 100px;
+    left: 130px;
+}
+.oko{
+    height: 60px;
+    width: 40%;
+    border: 1px solid white;
+    background: url(./cr.png);
+    background-position: center;
+    background-size: cover;
+    border-radius: 50%;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.diego{
+    position: absolute;
+    top: 100px;
+    left: 450px;
+    
+}
+.calc{
+    height: 60px;
+    width: 40%;
+    border: 1px solid white;
+    background: url(./images.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 50%;
+    margin-top: 10px;
+    margin-left: 10px;
+
+}
+.virgin{
+    position: absolute;
+    top: 100px;
+    left: 800px;
+
+}
+.hav{
+    position: absolute;
+    top: 200px;
+    left: 280px;
+}
+
+
+
+
+
+
+    
+    
+    
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
